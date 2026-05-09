@@ -12,6 +12,7 @@ public:
     std::vector<std::vector<std::vector<Block>>> blocks;
     glm::vec2 position; // x, z
 
+    Chunk();
     Chunk(glm::vec2 pos);
     void generate();
     Block& getBlock(int x, int y, int z);

@@ -1,6 +1,10 @@
 #include "Chunk.h"
 #include <random>
 
+Chunk::Chunk() : position(0, 0) {
+    blocks.resize(CHUNK_SIZE, std::vector<std::vector<Block>>(CHUNK_SIZE, std::vector<Block>(CHUNK_SIZE)));
+}
+
 Chunk::Chunk(glm::vec2 pos) : position(pos) {
     blocks.resize(CHUNK_SIZE, std::vector<std::vector<Block>>(CHUNK_SIZE, std::vector<Block>(CHUNK_SIZE)));
     generate();

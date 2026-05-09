@@ -1,0 +1,3 @@
+/workspaces/Red-Cubed/build/CMakeFiles/minecraft.dir
+/workspaces/Red-Cubed/build/CMakeFiles/edit_cache.dir
+/workspaces/Red-Cubed/build/CMakeFiles/rebuild_cache.dir
